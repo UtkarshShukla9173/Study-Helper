@@ -9,8 +9,8 @@ export default function Header() {
             <GraduationCap aria-hidden="true" size={24} />
           </span>
           <div>
-            <p className="text-lg font-extrabold tracking-normal text-slate-950">AI Study Helper</p>
-            <p className="text-xs font-medium text-slate-500">Simple notes for smarter revision</p>
+            <p className="text-lg font-extrabold tracking-normal text-slate-950">StudySnap AI</p>
+            <p className="text-xs font-medium text-slate-500">(The I Forgot Everything Solution )</p>
           </div>
         </div>
         <a

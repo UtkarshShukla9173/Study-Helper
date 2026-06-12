@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "AI Study Helper",
+  title: "StudySnap AI", 
   description: "Generate clear school study notes, questions, MCQs, and revision summaries with AI."
 };
 
