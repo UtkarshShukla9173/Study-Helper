@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #172033;
+}
+
+::selection {
+  background: #bfdbfe;
+}
+
+.study-markdown {
+  color: #1f2937;
+}
+
+.study-markdown h1,
+.study-markdown h2,
+.study-markdown h3 {
+  color: #0f172a;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.study-markdown h1 {
+  font-size: 1.9rem;
+  margin: 0 0 1rem;
+}
+
+.study-markdown h2 {
+  border-bottom: 1px solid #dbeafe;
+  font-size: 1.35rem;
+  margin: 1.75rem 0 0.75rem;
+  padding-bottom: 0.4rem;
+}
+
+.study-markdown h3 {
+  font-size: 1.1rem;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.study-markdown p {
+  line-height: 1.75;
+  margin: 0.7rem 0;
+}
+
+.study-markdown ul,
+.study-markdown ol {
+  margin: 0.75rem 0 0.75rem 1.25rem;
+  padding-left: 0.75rem;
+}
+
+.study-markdown li {
+  line-height: 1.75;
+  margin: 0.35rem 0;
+}
+
+.study-markdown strong {
+  color: #0f172a;
+}
+
+.study-markdown table {
+  border-collapse: collapse;
+  display: block;
+  margin: 1rem 0;
+  overflow-x: auto;
+  width: 100%;
+}
+
+.study-markdown th,
+.study-markdown td {
+  border: 1px solid #bfdbfe;
+  padding: 0.65rem;
+  text-align: left;
+}
+
+.study-markdown th {
+  background: #eff6ff;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
